@@ -1,0 +1,2 @@
+"""System diagnostics domain."""
+

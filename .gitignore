@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pycache-check/
+.venv/
+venv/
+env/
+*.log
+
+manuals-storage/raw/*
+!manuals-storage/raw/.gitkeep
+vector-storage/faiss/*
+!vector-storage/faiss/.gitkeep
+
+# Ignore environment and secret files
+.env
+**/.env
+.env.*
+*.env
+.en
+**/.en
+*.secret
+*.key
+*.pem
+
